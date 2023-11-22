@@ -3,7 +3,7 @@
 * Open VScode
 * Click to clone repo and pass in copied url
 * Create a virtual environment. I use the following command to do this:
-> python3 -m Venn .venv
+> python3 -m venv .venv
 Agree to select as workspace folder
 * Move into virtual environment. I use command:
 > source .venv/bin/activate
